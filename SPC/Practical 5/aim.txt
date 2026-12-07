@@ -1,0 +1,6 @@
+Aim: Declare variables of different types (int, float, char) and print them. Assign values to them and experiment with naming conventions and scope.
+Concept Used: 
+ • Variables and Data Types (int, float, char)
+ • Local and Global variables 
+ • Block scope of a variable
+ • printf() and format specifiers

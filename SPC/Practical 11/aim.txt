@@ -1,0 +1,7 @@
+Aim: Write a program using while loop to print the sum of first n natural numbers. 
+Concepts Used :
+•	While Loop
+•	Variables and Data Types 
+•	Arithmetic Operators 
+•	Loop Control Statement 
+•	Input and Output Functions.

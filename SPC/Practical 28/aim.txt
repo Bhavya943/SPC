@@ -1,0 +1,4 @@
+Aim: Write a C program to add two complex numbers using the concept of structures in C.  
+Concept used:
+Structures Variables and Data Types 
+ Arithmetic Operations  Input and Output Functions 

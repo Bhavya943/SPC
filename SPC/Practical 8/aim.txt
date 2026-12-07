@@ -1,0 +1,5 @@
+Aim: Write a program using ternary operator to find the maximum of three numbers .Perform type casting between int ,float and char types.
+Concept Used: 
+• Variables and Data Types 
+• Input and Output Functions 
+• Type Casting (int, float, char)

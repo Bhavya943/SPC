@@ -1,0 +1,7 @@
+Aim: Write the program to count the digits in a number and then print the reverse of the number also.
+Concepts Used: 
+•	While Loop 
+•	Arithmetic Operators 
+•	Modulus Operator (%) 
+•	Variables and Data Types 
+•	Input and Output Functions.

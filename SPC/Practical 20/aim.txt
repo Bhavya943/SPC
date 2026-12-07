@@ -1,0 +1,7 @@
+Aim: Write user-defined functions for (a) calculating factorial, (b) checking prime number, and (c) swapping two numbers.
+Concepts Used: 
+•	User-defined Functions 
+•	Function Declaration, Definition and Calling 
+•	Function with return value (factorial, isPrime) 
+•	 Pointers and Call by Reference (swap) 
+•	 Input and Output Function

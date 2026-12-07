@@ -1,0 +1,7 @@
+Aim: Write a program to display prime numbers between intervals using a         function.
+Concepts Used: 
+•	User-defined Functions 
+•	 Function with return value (isPrime) 
+•	 for loop and Conditional Statements 
+•	 Prime numbers 
+•	 Input and Output Function

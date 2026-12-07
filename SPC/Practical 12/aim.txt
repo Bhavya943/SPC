@@ -1,0 +1,7 @@
+Aim: Write a program to check a number is Armstrong or not using For loop.
+Concepts Used:
+•	For Loop 
+•	 Arithmetic Operators 
+•	Variables and Data Types 
+•	 Modulus Operator (%) 
+•	 Input and Output Functions

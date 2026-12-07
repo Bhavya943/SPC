@@ -1,0 +1,7 @@
+Aim: Given an array of integers, write a program to find all the duplicates in the array.  
+Concepts used:
+•	One Dimensional Array 
+•	Nested Loop
+•	 Searching and comparing elements
+•	Break and continue statements 
+•	Conditional Statements 

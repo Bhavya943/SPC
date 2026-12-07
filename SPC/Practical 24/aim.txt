@@ -1,0 +1,7 @@
+Aim: Write a program matrix multiplication using the concept of 2D array  
+Concepts used:  
+•	Two-Dimensional Arrays 
+•	Nested Loops 
+•	Matrix Multiplication Variables and Data Types  
+•	Input and Output 
+•	Functions 

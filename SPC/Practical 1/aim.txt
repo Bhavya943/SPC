@@ -1,0 +1,3 @@
+Aim: Install C compiler (GCC/Code::Blocks), set up IDE, compile and run the first "Hello, World!" program.
+Concept Used: 
+This experiment uses basic concepts of C programming including IDE setup, GCC compiler, header files, main() function and printf() function to display output on screen

@@ -1,0 +1,7 @@
+Aim: Experiment with auto, static, register, and extern variables.
+Concepts used
+•	Storage Classes: auto, static, register, extern  
+•	Variable Lifetime and Scope  
+•	 Local and Global Variables  
+•	Functions
+•	for loop 

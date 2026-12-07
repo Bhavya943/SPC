@@ -1,0 +1,6 @@
+Aim: Write a menu driven C program to show the use of inbuilt string functions like strlen, strcat, strcpy, strcmp, strrev etc. 
+Concept used:  
+Strings String Handling Functions  
+Menu Driven Program 
+Switch Case Statement  
+Header File <string.h> Input and Output Functions 

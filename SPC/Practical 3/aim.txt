@@ -1,0 +1,6 @@
+Aim: Write a program using macros and preprocessor directives. Use #define to create constants and include stdio.h. Demonstrate the effect of comments in your code.
+Concept Used: 
+ • Preprocessor directives (#include, #define)
+ • Symbolic constants using #define
+ • Constant Variable(const): Used to declare DAYS, whose value cannot be changed.
+ • Effect of comments (ignored by the compiler)

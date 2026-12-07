@@ -1,0 +1,19 @@
+: Write a program to print the following patterns:
+a)    *                                                      
+ * *                                                                      
+ * * *
+ * * * *
+ * * * * *
+ * * * * * *     
+
+b)                 *
+                 * *
+               * * *     
+             * * * *
+           * * * * *
+Concepts Used:
+•	Nested Loops
+•	 For Loop
+•	 Pattern Printing 
+•	Input and Output Functions
+•	 Loop Control Statements

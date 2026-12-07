@@ -1,0 +1,7 @@
+Aim: Write a program to generate the Fibonacci series.
+Concepts Used: 
+•	For Loop
+•	 Variables and Data Types 
+•	Arithmetic Operations 
+•	Loop Control Statement 
+•	Input and Output Functions

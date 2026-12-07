@@ -1,0 +1,7 @@
+Aim: Write a simple C program to print "Hello, C!" on the screen. Include comments, experiment with main() function and basic syntax. Compile and run the program.
+Concept Used: 
+ • Basic syntax and structure of a C program 
+ • main() function
+ • Single-line (//) and multi-line (/* */) comments 
+ • printf() function and escape sequence (\n) 
+ • Header file (stdio.h)

@@ -1,0 +1,7 @@
+ Aim:Write a program to transpose a given matrix. 
+ Concepts used:
+•	Two Dimensional Arrays 
+•	Nested Loops  
+•	Matrix Transpose 
+•	Variables and Data Types Input and Output 
+•	Functions 
